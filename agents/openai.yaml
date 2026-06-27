@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Session Visibility Repair"
+  short_description: "Repair Codex Desktop sessions that disappear from projects."
+  default_prompt: "Diagnose and repair Codex Desktop project chats showing No chats or disappearing after startup."
